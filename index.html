@@ -1,0 +1,891 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Niloufar Azad | Head of Operations & Growth</title>
+  <meta name="description" content="Head of Operations & Growth | AI-Driven Systems & Strategy | Scaling Digital Products, MarTech & Performance Marketing" />
+  
+  <!-- Google Fonts: Plus Jakarta Sans (EN) & Vazirmatn (FA) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Vazirmatn:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg-primary: #070b14;
+      --bg-secondary: #0d1424;
+      --card-bg: rgba(17, 25, 44, 0.65);
+      --card-border: rgba(99, 145, 255, 0.16);
+      --card-hover-border: rgba(56, 189, 248, 0.45);
+      --text-primary: #f8fafc;
+      --text-secondary: #94a3b8;
+      --accent-blue: #38bdf8;
+      --accent-indigo: #6366f1;
+      --accent-emerald: #10b981;
+      --gradient-main: linear-gradient(135deg, #38bdf8 0%, #818cf8 50%, #34d399 100%);
+      --font-en: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-fa: 'Vazirmatn', Tahoma, sans-serif;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background-color: var(--bg-primary);
+      color: var(--text-primary);
+      font-family: var(--font-en);
+      line-height: 1.65;
+      overflow-x: hidden;
+      position: relative;
+    }
+
+    html[lang="fa"] body {
+      font-family: var(--font-fa);
+      line-height: 1.85;
+    }
+
+    /* Ambient Animated Background Glows */
+    .bg-glow {
+      position: fixed;
+      width: 550px;
+      height: 550px;
+      border-radius: 50%;
+      filter: blur(130px);
+      z-index: -1;
+      opacity: 0.22;
+      pointer-events: none;
+      animation: floatGlow 14s ease-in-out infinite alternate;
+    }
+
+    .glow-1 {
+      top: -150px;
+      left: -100px;
+      background: radial-gradient(circle, #38bdf8, transparent 70%);
+    }
+
+    .glow-2 {
+      bottom: -150px;
+      right: -100px;
+      background: radial-gradient(circle, #6366f1, transparent 70%);
+      animation-delay: -7s;
+    }
+
+    @keyframes floatGlow {
+      0% { transform: translate(0, 0) scale(1); }
+      100% { transform: translate(60px, 40px) scale(1.12); }
+    }
+
+    /* Subtle Grid Pattern */
+    .grid-overlay {
+      position: fixed;
+      inset: 0;
+      background-image: linear-gradient(rgba(255, 255, 255, 0.025) 1px, transparent 1px),
+                        linear-gradient(90deg, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
+      background-size: 48px 48px;
+      z-index: -2;
+      pointer-events: none;
+    }
+
+    .container {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Navbar */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      background: rgba(7, 11, 20, 0.78);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+    }
+
+    .nav-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      height: 74px;
+    }
+
+    .brand {
+      font-weight: 800;
+      font-size: 1.15rem;
+      letter-spacing: -0.02em;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .status-dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: var(--accent-emerald);
+      box-shadow: 0 0 12px var(--accent-emerald);
+      animation: pulse 2s infinite;
+    }
+
+    @keyframes pulse {
+      0% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.7); }
+      70% { transform: scale(1); box-shadow: 0 0 0 8px rgba(16, 185, 129, 0); }
+      100% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(16, 185, 129, 0); }
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 22px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      color: var(--text-secondary);
+      text-decoration: none;
+      font-size: 0.92rem;
+      font-weight: 500;
+      transition: color 0.25s;
+    }
+
+    .nav-links a:hover {
+      color: var(--text-primary);
+    }
+
+    .lang-btn {
+      background: rgba(56, 189, 248, 0.12);
+      color: var(--accent-blue);
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      padding: 7px 15px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.25s ease;
+      font-family: inherit;
+    }
+
+    .lang-btn:hover {
+      background: var(--accent-blue);
+      color: #070b14;
+      transform: translateY(-1px);
+    }
+
+    /* Hero Section */
+    .hero {
+      padding: 88px 0 64px;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: rgba(99, 102, 241, 0.12);
+      border: 1px solid rgba(99, 102, 241, 0.3);
+      color: #a5b4fc;
+      font-size: 0.82rem;
+      font-weight: 600;
+      margin-bottom: 22px;
+    }
+
+    .hero h1 {
+      font-size: clamp(2.1rem, 4.5vw, 3.45rem);
+      font-weight: 800;
+      line-height: 1.18;
+      letter-spacing: -0.03em;
+      margin-bottom: 22px;
+      max-width: 880px;
+    }
+
+    html[lang="fa"] .hero h1 {
+      letter-spacing: 0;
+      line-height: 1.35;
+    }
+
+    .gradient-text {
+      background: var(--gradient-main);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .hero-desc {
+      font-size: 1.1rem;
+      color: var(--text-secondary);
+      max-width: 740px;
+      margin-bottom: 34px;
+    }
+
+    .hero-cta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, #38bdf8, #6366f1);
+      color: #ffffff;
+      padding: 13px 26px;
+      border-radius: 12px;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.95rem;
+      transition: transform 0.25s, box-shadow 0.25s;
+      box-shadow: 0 8px 24px rgba(56, 189, 248, 0.22);
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 30px rgba(56, 189, 248, 0.35);
+    }
+
+    .btn-secondary {
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      color: var(--text-primary);
+      padding: 13px 26px;
+      border-radius: 12px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.95rem;
+      transition: all 0.25s;
+    }
+
+    .btn-secondary:hover {
+      background: rgba(255, 255, 255, 0.09);
+      border-color: var(--accent-blue);
+    }
+
+    /* Metrics Strip */
+    .metrics-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 18px;
+      margin: 30px 0 80px;
+    }
+
+    .metric-card {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 18px;
+      padding: 24px 20px;
+      backdrop-filter: blur(12px);
+      transition: border-color 0.3s, transform 0.3s;
+    }
+
+    .metric-card:hover {
+      border-color: var(--card-hover-border);
+      transform: translateY(-4px);
+    }
+
+    .metric-value {
+      font-size: 2rem;
+      font-weight: 800;
+      background: var(--gradient-main);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin-bottom: 6px;
+      display: block;
+    }
+
+    .metric-label {
+      font-size: 0.88rem;
+      color: var(--text-secondary);
+      font-weight: 500;
+    }
+
+    /* Section Headers */
+    section {
+      padding: 56px 0;
+    }
+
+    .section-header {
+      margin-bottom: 36px;
+    }
+
+    .section-tag {
+      color: var(--accent-blue);
+      font-size: 0.82rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      display: block;
+      margin-bottom: 8px;
+    }
+
+    html[lang="fa"] .section-tag {
+      letter-spacing: 0;
+    }
+
+    .section-title {
+      font-size: clamp(1.6rem, 3vw, 2.2rem);
+      font-weight: 800;
+    }
+
+    /* Operating Model Comparison (17-Team vs Lean AI-First) */
+    .model-box {
+      background: linear-gradient(145deg, rgba(17, 25, 44, 0.85), rgba(10, 16, 30, 0.9));
+      border: 1px solid rgba(56, 189, 248, 0.25);
+      border-radius: 24px;
+      padding: 36px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 32px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .model-col {
+      padding: 24px;
+      border-radius: 16px;
+      background: rgba(255, 255, 255, 0.025);
+      border: 1px solid rgba(255, 255, 255, 0.06);
+    }
+
+    .model-col.highlight {
+      background: rgba(56, 189, 248, 0.06);
+      border-color: rgba(56, 189, 248, 0.3);
+    }
+
+    .model-col h3 {
+      font-size: 1.15rem;
+      margin-bottom: 12px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .model-col p {
+      color: var(--text-secondary);
+      font-size: 0.95rem;
+    }
+
+    /* Bento Grid Capabilities */
+    .bento-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 22px;
+    }
+
+    .bento-card {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 20px;
+      padding: 30px;
+      transition: all 0.3s ease;
+      position: relative;
+    }
+
+    .bento-card:hover {
+      border-color: var(--card-hover-border);
+      transform: translateY(-4px);
+      box-shadow: 0 16px 36px rgba(0, 0, 0, 0.35);
+    }
+
+    .card-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      background: rgba(56, 189, 248, 0.12);
+      border: 1px solid rgba(56, 189, 248, 0.25);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--accent-blue);
+      font-weight: 800;
+      margin-bottom: 18px;
+      font-size: 1.1rem;
+    }
+
+    .bento-card h3 {
+      font-size: 1.22rem;
+      margin-bottom: 12px;
+    }
+
+    .bento-card p {
+      color: var(--text-secondary);
+      font-size: 0.95rem;
+      margin-bottom: 18px;
+    }
+
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .tag {
+      font-size: 0.78rem;
+      padding: 4px 11px;
+      border-radius: 8px;
+      background: rgba(255, 255, 255, 0.05);
+      color: #cbd5e1;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    /* Case Studies */
+    .cases-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+    }
+
+    .case-card {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 20px;
+      padding: 28px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: all 0.3s ease;
+    }
+
+    .case-card:hover {
+      border-color: var(--accent-emerald);
+      transform: translateY(-4px);
+    }
+
+    .case-kpi {
+      font-size: 1.45rem;
+      font-weight: 800;
+      color: var(--accent-emerald);
+      margin-bottom: 10px;
+    }
+
+    .case-card h4 {
+      font-size: 1.08rem;
+      margin-bottom: 10px;
+    }
+
+    .case-card p {
+      font-size: 0.9rem;
+      color: var(--text-secondary);
+    }
+
+    /* Contact / CTA Banner */
+    .cta-box {
+      background: linear-gradient(135deg, rgba(17, 25, 44, 0.95), rgba(30, 41, 75, 0.85));
+      border: 1px solid rgba(99, 102, 241, 0.35);
+      border-radius: 24px;
+      padding: 48px 36px;
+      text-align: center;
+      margin: 40px 0 60px;
+    }
+
+    .cta-box h2 {
+      font-size: clamp(1.5rem, 3vw, 2.1rem);
+      margin-bottom: 14px;
+    }
+
+    .cta-box p {
+      color: var(--text-secondary);
+      max-width: 640px;
+      margin: 0 auto 28px;
+    }
+
+    footer {
+      border-top: 1px solid rgba(255, 255, 255, 0.06);
+      padding: 28px 0;
+      text-align: center;
+      color: var(--text-secondary);
+      font-size: 0.86rem;
+    }
+
+    /* Scroll Reveal Animation */
+    .reveal {
+      opacity: 0;
+      transform: translateY(26px);
+      transition: opacity 0.7s ease, transform 0.7s ease;
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Responsive */
+    @media (max-width: 900px) {
+      .metrics-grid { grid-template-columns: repeat(2, 1fr); }
+      .model-box, .bento-grid, .cases-grid { grid-template-columns: 1fr; }
+      .nav-links { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="grid-overlay"></div>
+  <div class="bg-glow glow-1"></div>
+  <div class="bg-glow glow-2"></div>
+
+  <header>
+    <div class="container nav-inner">
+      <div class="brand">
+        <span class="status-dot"></span>
+        <span data-i18n="brandName">Niloufar Azad</span>
+      </div>
+      <div class="nav-actions">
+        <ul class="nav-links">
+          <li><a href="#model" data-i18n="navModel">Operating Model</a></li>
+          <li><a href="#expertise" data-i18n="navExpertise">Expertise</a></li>
+          <li><a href="#impact" data-i18n="navImpact">Impact</a></li>
+          <li><a href="#contact" data-i18n="navContact">Contact</a></li>
+        </ul>
+        <button class="lang-btn" id="langToggle" onclick="toggleLanguage()">فارسی</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Hero -->
+    <section class="hero reveal">
+      <div class="badge" data-i18n="heroBadge">100% Remote Global Leadership • Head of Operations & Growth</div>
+      <h1>
+        <span data-i18n="heroTitle1">Architecting </span>
+        <span class="gradient-text" data-i18n="heroTitleHighlight">AI-Driven Operations</span>
+        <span data-i18n="heroTitle2"> & Scalable Product Growth</span>
+      </h1>
+      <p class="hero-desc" data-i18n="heroDesc">
+        With 8+ years in data-driven digital strategy, I bridge business operations, product delivery, and growth engines (SEO, GEO & Paid Media). After leading a 17-member multidisciplinary team, I now direct multi-department execution through a lean Human + AI operating model.
+      </p>
+      <div class="hero-cta">
+        <a href="https://www.linkedin.com/in/niloufar-azad" target="_blank" rel="noopener" class="btn-primary" data-i18n="ctaLinkedin">Connect on LinkedIn</a>
+        <a href="#impact" class="btn-secondary" data-i18n="ctaImpact">Explore Measurable Impact</a>
+      </div>
+    </section>
+
+    <!-- Metrics -->
+    <div class="metrics-grid reveal">
+      <div class="metric-card">
+        <span class="metric-value" data-target="8" data-suffix="+">8+</span>
+        <span class="metric-label" data-i18n="stat1">Years in Digital Strategy & Growth</span>
+      </div>
+      <div class="metric-card">
+        <span class="metric-value" data-target="17" data-suffix="">17</span>
+        <span class="metric-label" data-i18n="stat2">Cross-Functional Team Led</span>
+      </div>
+      <div class="metric-card">
+        <span class="metric-value" data-target="300" data-suffix="%">300%</span>
+        <span class="metric-label" data-i18n="stat3">Peak Organic Traffic Scale</span>
+      </div>
+      <div class="metric-card">
+        <span class="metric-value" data-target="7" data-suffix="x">7x</span>
+        <span class="metric-label" data-i18n="stat4">Paid Campaign Blended ROI</span>
+      </div>
+    </div>
+
+    <!-- Operating Model Evolution -->
+    <section id="model" class="reveal">
+      <div class="section-header">
+        <span class="section-tag" data-i18n="modelTag">Leadership Evolution</span>
+        <h2 class="section-title" data-i18n="modelTitle">From 17-Member Team to Lean AI-First Execution</h2>
+      </div>
+      <div class="model-box">
+        <div class="model-col">
+          <h3 data-i18n="modelCol1Title">01. Multidisciplinary Team Leadership</h3>
+          <p data-i18n="modelCol1Desc">
+            Previously directed a 17-member cross-functional organization—including direct reports and team leads—across Product Management, Frontend/Backend Engineering, UI/UX, SEO, Meta Ads, Social Media, and Content Production, establishing clear SOPs and KPI governance.
+          </p>
+        </div>
+        <div class="model-col highlight">
+          <h3 data-i18n="modelCol2Title">02. Modern Human + AI Operating Model</h3>
+          <p data-i18n="modelCol2Desc">
+            Today, I replace multi-layer operational overhead with custom AI workflows, automated pipelines, and strict strategic oversight—delivering the full output of product, growth, and content departments with high speed and capital efficiency.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Core Capabilities -->
+    <section id="expertise" class="reveal">
+      <div class="section-header">
+        <span class="section-tag" data-i18n="expTag">Core Capabilities</span>
+        <h2 class="section-title" data-i18n="expTitle">Systems, Product & Growth Architecture</h2>
+      </div>
+      <div class="bento-grid">
+        <div class="bento-card">
+          <div class="card-icon">01</div>
+          <h3 data-i18n="cap1Title">AI-Driven Operations & Internal Tooling</h3>
+          <p data-i18n="cap1Desc">
+            Streamlining distributed execution with asynchronous governance, custom internal tools, APIs, webhooks, and AI-assisted workflows that eliminate repetitive bottlenecks.
+          </p>
+          <div class="tags">
+            <span class="tag">Workflow Automation</span>
+            <span class="tag">Async Ops</span>
+            <span class="tag">SOP Architecture</span>
+            <span class="tag">AI Agents</span>
+          </div>
+        </div>
+
+        <div class="bento-card">
+          <div class="card-icon">02</div>
+          <h3 data-i18n="cap2Title">Search Visibility (Technical SEO & AI/GEO)</h3>
+          <p data-i18n="cap2Desc">
+            Scaling organic acquisition across Google and AI search engines (LLMs) through semantic site architecture, structured schema, and high-intent content ecosystems.
+          </p>
+          <div class="tags">
+            <span class="tag">Technical SEO</span>
+            <span class="tag">GEO / LLM Search</span>
+            <span class="tag">GA4 & GTM</span>
+            <span class="tag">Looker Studio</span>
+          </div>
+        </div>
+
+        <div class="bento-card">
+          <div class="card-icon">03</div>
+          <h3 data-i18n="cap3Title">Product Management & UX Delivery</h3>
+          <p data-i18n="cap3Desc">
+            Translating business objectives into structured PRDs, wireframes, and conversion-focused UI/UX design systems—bridging engineering and growth sprints from roadmap to launch.
+          </p>
+          <div class="tags">
+            <span class="tag">Product Ops</span>
+            <span class="tag">PRDs & Wireframes</span>
+            <span class="tag">UI/UX Systems</span>
+            <span class="tag">CRO</span>
+          </div>
+        </div>
+
+        <div class="bento-card">
+          <div class="card-icon">04</div>
+          <h3 data-i18n="cap4Title">Performance Marketing & Brand Strategy</h3>
+          <p data-i18n="cap4Desc">
+            Combining Mini-MBA brand positioning frameworks with disciplined campaign budget management across paid acquisition channels to maximize ROAS and revenue growth.
+          </p>
+          <div class="tags">
+            <span class="tag">Meta Ads</span>
+            <span class="tag">Budget Optimization</span>
+            <span class="tag">Brand Positioning</span>
+            <span class="tag">Full-Funnel Growth</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Selected Impact -->
+    <section id="impact" class="reveal">
+      <div class="section-header">
+        <span class="section-tag" data-i18n="impTag">Track Record</span>
+        <h2 class="section-title" data-i18n="impTitle">Selected Performance Outcomes</h2>
+      </div>
+      <div class="cases-grid">
+        <div class="case-card">
+          <div>
+            <div class="case-kpi">+300% Organic Traffic</div>
+            <h4 data-i18n="case1Title">International Search & Analytics Scale</h4>
+            <p data-i18n="case1Desc">
+              Re-architected semantic URLs, schema markup, and executive Looker Studio KPI dashboards across international accounts.
+            </p>
+          </div>
+        </div>
+
+        <div class="case-card">
+          <div>
+            <div class="case-kpi">1.5% → 3.0% CVR</div>
+            <h4 data-i18n="case2Title">Full-Funnel CRO & UX Overhaul</h4>
+            <p data-i18n="case2Desc">
+              Doubled e-commerce conversion rates and cut bounce rates from 65% to 45% through user-centric UX redesigns and speed optimization.
+            </p>
+          </div>
+        </div>
+
+        <div class="case-card">
+          <div>
+            <div class="case-kpi">3x → 7x Paid ROI</div>
+            <h4 data-i18n="case3Title">Data-Driven Acquisition & Retargeting</h4>
+            <p data-i18n="case3Desc">
+              Scaled multi-channel paid performance funnels via audience segmentation, automated retargeting, and disciplined budget allocation.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact CTA -->
+    <section id="contact" class="reveal">
+      <div class="cta-box">
+        <h2 data-i18n="ctaTitle">Open to Global Remote Leadership & Advisory</h2>
+        <p data-i18n="ctaDesc">
+          Available for Full-Time Executive/Head roles, Fractional Operations & Growth Leadership, and Strategic AI Transformation Consulting.
+        </p>
+        <div class="hero-cta" style="justify-content: center;">
+          <a href="https://www.linkedin.com/in/niloufar-azad" target="_blank" rel="noopener" class="btn-primary" data-i18n="ctaBtn1">Message on LinkedIn</a>
+          <a href="https://niloufarazad.carrd.co" target="_blank" rel="noopener" class="btn-secondary" data-i18n="ctaBtn2">Extended Case Studies</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p data-i18n="footerText">© 2026 Niloufar Azad — Head of Operations & Growth. Built for global remote execution.</p>
+    </div>
+  </footer>
+
+  <script>
+    const translations = {
+      en: {
+        brandName: "Niloufar Azad",
+        navModel: "Operating Model",
+        navExpertise: "Expertise",
+        navImpact: "Impact",
+        navContact: "Contact",
+        heroBadge: "100% Remote Global Leadership • Head of Operations & Growth",
+        heroTitle1: "Architecting ",
+        heroTitleHighlight: "AI-Driven Operations",
+        heroTitle2: " & Scalable Product Growth",
+        heroDesc: "With 8+ years in data-driven digital strategy, I bridge business operations, product delivery, and growth engines (SEO, GEO & Paid Media). After leading a 17-member multidisciplinary team, I now direct multi-department execution through a lean Human + AI operating model.",
+        ctaLinkedin: "Connect on LinkedIn",
+        ctaImpact: "Explore Measurable Impact",
+        stat1: "Years in Digital Strategy & Growth",
+        stat2: "Cross-Functional Team Led",
+        stat3: "Peak Organic Traffic Scale",
+        stat4: "Paid Campaign Blended ROI",
+        modelTag: "Leadership Evolution",
+        modelTitle: "From 17-Member Team to Lean AI-First Execution",
+        modelCol1Title: "01. Multidisciplinary Team Leadership",
+        modelCol1Desc: "Previously directed a 17-member cross-functional organization—including direct reports and team leads—across Product Management, Frontend/Backend Engineering, UI/UX, SEO, Meta Ads, Social Media, and Content Production, establishing clear SOPs and KPI governance.",
+        modelCol2Title: "02. Modern Human + AI Operating Model",
+        modelCol2Desc: "Today, I replace multi-layer operational overhead with custom AI workflows, automated pipelines, and strict strategic oversight—delivering the full output of product, growth, and content departments with high speed and capital efficiency.",
+        expTag: "Core Capabilities",
+        expTitle: "Systems, Product & Growth Architecture",
+        cap1Title: "AI-Driven Operations & Internal Tooling",
+        cap1Desc: "Streamlining distributed execution with asynchronous governance, custom internal tools, APIs, webhooks, and AI-assisted workflows that eliminate repetitive bottlenecks.",
+        cap2Title: "Search Visibility (Technical SEO & AI/GEO)",
+        cap2Desc: "Scaling organic acquisition across Google and AI search engines (LLMs) through semantic site architecture, structured schema, and high-intent content ecosystems.",
+        cap3Title: "Product Management & UX Delivery",
+        cap3Desc: "Translating business objectives into structured PRDs, wireframes, and conversion-focused UI/UX design systems—bridging engineering and growth sprints from roadmap to launch.",
+        cap4Title: "Performance Marketing & Brand Strategy",
+        cap4Desc: "Combining Mini-MBA brand positioning frameworks with disciplined campaign budget management across paid acquisition channels to maximize ROAS and revenue growth.",
+        impTag: "Track Record",
+        impTitle: "Selected Performance Outcomes",
+        case1Title: "International Search & Analytics Scale",
+        case1Desc: "Re-architected semantic URLs, schema markup, and executive Looker Studio KPI dashboards across international accounts.",
+        case2Title: "Full-Funnel CRO & UX Overhaul",
+        case2Desc: "Doubled e-commerce conversion rates and cut bounce rates from 65% to 45% through user-centric UX redesigns and speed optimization.",
+        case3Title: "Data-Driven Acquisition & Retargeting",
+        case3Desc: "Scaled multi-channel paid performance funnels via audience segmentation, automated retargeting, and disciplined budget allocation.",
+        ctaTitle: "Open to Global Remote Leadership & Advisory",
+        ctaDesc: "Available for Full-Time Executive/Head roles, Fractional Operations & Growth Leadership, and Strategic AI Transformation Consulting.",
+        ctaBtn1: "Message on LinkedIn",
+        ctaBtn2: "Extended Case Studies",
+        footerText: "© 2026 Niloufar Azad — Head of Operations & Growth. Built for global remote execution."
+      },
+      fa: {
+        brandName: "نیلوفر آزاد",
+        navModel: "مدل عملیاتی",
+        navExpertise: "تخصص‌ها",
+        navImpact: "دستاوردها",
+        navContact: "تماس",
+        heroBadge: "مدیریت ۱۰۰٪ دورکار و بین‌المللی • مدیر ارشد عملیات و رشد",
+        heroTitle1: "معماری ",
+        heroTitleHighlight: "سیستم‌های عملیات هوشمند (AI)",
+        heroTitle2: " و رشد مقیاس‌پذیر محصول",
+        heroDesc: "با بیش از ۸ سال تجربه در استراتژی دیجیتال داده‌محور، بین عملیات کسب‌وکار، تحویل محصول و موتورهای رشد (SEO، GEO و پرفورمنس مارکتینگ) پیوند ایجاد می‌کنم. پس از رهبری یک تیم ۱۷ نفره چندتخصصی، امروز اجرای تمام دپارتمان‌ها را با یک مدل چابک Human + AI هدایت می‌کنم.",
+        ctaLinkedin: "ارتباط در لینکدین",
+        ctaImpact: "مشاهده نتایج و دستاوردها",
+        stat1: "سال تجربه در استراتژی و رشد",
+        stat2: "نفر تیم چندتخصصی هدایت‌شده",
+        stat3: "رشد ترافیک ارگانیک هدفمند",
+        stat4: "بازگشت سرمایه کمپین‌های پولی",
+        modelTag: "تکامل مدل مدیریتی",
+        modelTitle: "گذار از تیم ۱۷ نفره به مدل عملیاتی چابک و AI-محور",
+        modelCol1Title: "۰۱. رهبری تیم‌های چندتخصصی",
+        modelCol1Desc: "مدیریت پیشین یک تیم ۱۷ نفره (شامل نیروهای مستقیم و سرپرستان تیم‌ها) در حوزه‌های مدیریت محصول، توسعه فرانت‌اند و بک‌اند، UI/UX، سئو، متا ادز، سوشال مدیا و تولید محتوا همراه با تدوین SOPها و شاخص‌های کلیدی عملکرد (KPI).",
+        modelCol2Title: "۰۲. مدل عملیاتی نوین Human + AI",
+        modelCol2Desc: "جایگزینی لایه‌های متعدد اجرایی با جریان‌های کاری هوشمند، اتوماسیون‌های اختصاصی و نظارت استراتژیک متمرکز؛ حفظ خروجی کامل دپارتمان‌های محصول، رشد و محتوا با بالاترین سرعت و بهره‌وری.",
+        expTag: "حوزه‌های تخصصی",
+        expTitle: "معماری سیستم‌ها، محصول و رشد",
+        cap1Title: "عملیات مبتنی بر AI و ابزارهای داخلی",
+        cap1Desc: "بهینه‌سازی اجرای تیم‌های توزیع‌شده با مدیریت غیرهمزمان (Async)، ساخت ابزارهای داخلی، اتصال APIها و وب‌هوک‌ها و پایپ‌لاین‌های هوش مصنوعی برای حذف گلوگاه‌های تکراری.",
+        cap2Title: "دیده‌شدن در جست‌وجو (سئو تکنیکال و AI/GEO)",
+        cap2Desc: "مقیاس‌دهی جذب ارگانیک در گوگل و موتورهای پاسخ‌گوی هوش مصنوعی (LLM) از طریق معماری معنایی سایت، اسکیماهای ساختاریافته و اکوسیستم محتوای تبدیل‌محور.",
+        cap3Title: "مدیریت محصول و تحویل تجربه کاربری (UX)",
+        cap3Desc: "تبدیل اهداف تجاری به مستندات محصول (PRD)، وایرفریم و سیستم‌های طراحی تبدیل‌محور؛ ایجاد هماهنگی کامل بین اسپرینت‌های فنی و مارکتینگ از ایده تا عرضه.",
+        cap4Title: "پرفورمنس مارکتینگ و استراتژی برند",
+        cap4Desc: "ترکیب چارچوب‌های جایگاه‌سازی برند (Mini-MBA Branding) با مدیریت دقیق بودجه کمپین‌های تبلیغاتی برای حداکثرسازی ROAS و رشد درآمد.",
+        impTag: "کارنامه اجرایی",
+        impTitle: "گزیده نتایج قابل‌اندازه‌گیری",
+        case1Title: "مقیاس‌دهی سئو و تحلیل داده بین‌المللی",
+        case1Desc: "بازطراحی ساختار معنایی URLها، پیاده‌سازی اسکیما و ساخت داشبوردهای مدیریتی Looker Studio برای پایش لحظه‌ای KPIها.",
+        case2Title: "بهینه‌سازی نرخ تبدیل (CRO) و بازطراحی UX",
+        case2Desc: "دوبرابر شدن نرخ تبدیل فروشگاه اینترنتی و کاهش نرخ پرش از ۶۵٪ به ۴۵٪ از طریق بازطراحی تجربه کاربری و افزایش سرعت.",
+        case3Title: "کمپین‌های داده‌محور جذب و ریتارگتینگ",
+        case3Desc: "ارتقای بازگشت سرمایه کمپین‌های تبلیغاتی از ۳ برابر به ۷ برابر با بخش‌بندی دقیق مخاطبان، قیف‌های بازاریابی مجدد و بهینه‌سازی بودجه.",
+        ctaTitle: "آماده همکاری در نقش‌های مدیریتی ریموت و مشاوره استراتژیک",
+        ctaDesc: "امکان همکاری به‌صورت تمام‌وقت (Head / Executive)، راهبری پاره‌وقت (Fractional Leadership) و مشاوره تحول دیجیتال و هوش مصنوعی.",
+        ctaBtn1: "ارسال پیام در لینکدین",
+        ctaBtn2: "مشاهده کیس‌استادی‌های بیشتر",
+        footerText: "© ۲۰۲۶ نیلوفر آزاد — مدیر ارشد عملیات و رشد. طراحی‌شده برای همکاری‌های بین‌المللی و دورکاری."
+      }
+    };
+
+    let currentLang = 'en';
+
+    function toggleLanguage() {
+      currentLang = currentLang === 'en' ? 'fa' : 'en';
+      const htmlEl = document.documentElement;
+      htmlEl.setAttribute('lang', currentLang);
+      htmlEl.setAttribute('dir', currentLang === 'fa' ? 'rtl' : 'ltr');
+
+      document.getElementById('langToggle').textContent = currentLang === 'en' ? 'فارسی' : 'English';
+
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        if (translations[currentLang][key]) {
+          el.textContent = translations[currentLang][key];
+        }
+      });
+    }
+
+    // Scroll Reveal Observer
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        }
+      });
+    }, { threshold: 0.12 });
+
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+    // Animated Number Counters
+    const counters = document.querySelectorAll('.metric-value');
+    const counterObserver = new IntersectionObserver((entries, obs) => {
+      entries.forEach(entry => {
+        if (!entry.isIntersecting) return;
+        const el = entry.target;
+        const target = +el.getAttribute('data-target');
+        const suffix = el.getAttribute('data-suffix') || '';
+        let current = 0;
+        const step = Math.max(1, Math.ceil(target / 40));
+        const timer = setInterval(() => {
+          current += step;
+          if (current >= target) {
+            el.textContent = target + suffix;
+            clearInterval(timer);
+          } else {
+            el.textContent = current + suffix;
+          }
+        }, 30);
+        obs.unobserve(el);
+      });
+    }, { threshold: 0.5 });
+
+    counters.forEach(c => counterObserver.observe(c));
+  </script>
+</body>
+</html>
