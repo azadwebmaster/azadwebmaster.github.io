@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" font-family="Inter,Arial,sans-serif">
+<rect width="960" height="540" fill="#f4f8fb"/>
+<text x="480" y="70" text-anchor="middle" font-size="26" font-weight="700" fill="#0b1530">How the UX audit worked</text>
+<g>
+<rect x="50" y="130" width="250" height="280" rx="16" fill="#fff" stroke="#dbe3f3" stroke-width="2"/>
+<rect x="78" y="156" width="52" height="52" rx="12" fill="#fff2dc"/>
+<circle cx="104" cy="182" r="14" fill="none" stroke="#0a4a98" stroke-width="3"/><path d="M99 176l14 6-14 6z" fill="#0a4a98"/>
+<text x="78" y="248" font-size="22" font-weight="700" fill="#0b1530">Watch</text>
+<text x="78" y="282" font-size="18" fill="#56627f">30 days of session</text>
+<text x="78" y="306" font-size="18" fill="#56627f">recordings per site</text>
+<text x="78" y="372" font-size="16" font-weight="700" fill="#b45309">Microsoft Clarity</text>
+</g>
+<path d="M312 270h26m-8-8 8 8-8 8" stroke="#f5871a" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<g>
+<rect x="355" y="130" width="250" height="280" rx="16" fill="#fff" stroke="#dbe3f3" stroke-width="2"/>
+<rect x="383" y="156" width="52" height="52" rx="12" fill="#fff2dc"/>
+<circle cx="409" cy="182" r="16" fill="#f5871a" opacity=".35"/><circle cx="409" cy="182" r="9" fill="#f5871a" opacity=".6"/><circle cx="409" cy="182" r="4" fill="#b45309"/>
+<text x="383" y="248" font-size="22" font-weight="700" fill="#0b1530">Find</text>
+<text x="383" y="282" font-size="18" fill="#56627f">Where visitors get</text>
+<text x="383" y="306" font-size="18" fill="#56627f">stuck: heatmaps,</text>
+<text x="383" y="330" font-size="18" fill="#56627f">checkout, mobile</text>
+<text x="383" y="372" font-size="16" font-weight="700" fill="#b45309">E-commerce + property</text>
+</g>
+<path d="M617 270h26m-8-8 8 8-8 8" stroke="#f5871a" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<g>
+<rect x="660" y="130" width="250" height="280" rx="16" fill="#fff" stroke="#dbe3f3" stroke-width="2"/>
+<rect x="688" y="156" width="52" height="52" rx="12" fill="#fff2dc"/>
+<path d="M702 184l8 8 16-18" fill="none" stroke="#0a4a98" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="688" y="248" font-size="22" font-weight="700" fill="#0b1530">Fix</text>
+<text x="688" y="282" font-size="18" fill="#56627f">Sticky add-to-cart,</text>
+<text x="688" y="306" font-size="18" fill="#56627f">reviews, filters,</text>
+<text x="688" y="330" font-size="18" fill="#56627f">faster header</text>
+<text x="688" y="372" font-size="16" font-weight="700" fill="#b45309">Proposals</text>
+</g>
+<text x="480" y="480" text-anchor="middle" font-size="16" fill="#56627f">Process diagram. Aug to Sep 2024, two UK sites.</text>
+</svg>
