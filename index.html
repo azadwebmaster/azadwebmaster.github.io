@@ -624,6 +624,17 @@ details.acc[open]>summary::after{content:"\2212"!important}
 html[dir=rtl] .ks b{text-align:right}
 .ks span{display:block;font-size:13.5px;line-height:1.4;color:var(--mute);overflow-wrap:anywhere}
 #np3 .pc>p{flex:0 0 auto}
+/* rhythm: one navy band, one accent for active tabs, open timeline, larger portrait */
+#skills{--surface:rgba(255,255,255,.05);--ink:#eef3ff;--mute:#b4c2e4;--line:#24488a;--soft:rgba(255,178,77,.14);--mint:#ffb24d;--teal:#ffb24d;background:#061a42;color:var(--ink)}
+#skills h2,#skills h3,#skills h4,#skills b,#skills strong{color:var(--ink)}
+#skills .ski,#skills .skm>summary{color:#ffb24d}
+#skills .sk .skm p b{color:var(--ink)}
+.need .nt button[aria-selected=true]{background:var(--amber)!important;border-color:var(--amber)!important;color:#fff!important}
+.need .nt button:hover{border-color:var(--amber)}
+#experience .path .pstep{background:transparent!important;border:0!important;box-shadow:none!important;border-radius:0;padding-inline:4px}
+.who img.me{width:168px!important;height:168px!important;border:4px solid var(--amber);box-shadow:0 12px 30px rgba(5,26,64,.18);object-fit:cover;flex:none}
+@media(max-width:640px){.who img.me{width:140px!important;height:140px!important}}
+#skills .sk .skm .pf{color:#ffb24d!important}
 .lang{display:inline-block;text-decoration:none;font-weight:700;font-size:14px;line-height:1;padding:9px 12px;border:1px solid currentColor;border-radius:999px;margin-inline:8px;color:inherit;vertical-align:middle;white-space:nowrap}
 #hd:not(.s) .lang{color:#fff}
 </style>
